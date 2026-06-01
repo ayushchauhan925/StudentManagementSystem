@@ -1,0 +1,55 @@
+# =========================
+# Spring Boot / Maven
+# =========================
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse
+backend/.project
+backend/.classpath
+backend/.settings/
+
+# IntelliJ
+backend/.idea/
+backend/*.iml
+
+# Logs
+backend/*.log
+
+# Maven generated
+backend/dependency-reduced-pom.xml
+
+# JAR/WAR
+*.jar
+*.war
+*.ear
+
+# =========================
+# React / Vite
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Env files
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.production.local
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS files
+# =========================
+Thumbs.db
+.DS_Store
+
+# =========================
+# Misc
+# =========================
+*.tmp
+*.swp
